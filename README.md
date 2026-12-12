@@ -1,4 +1,4 @@
-# Nuan
+# Nuan AI
 
 **AI for human presence.**
 
